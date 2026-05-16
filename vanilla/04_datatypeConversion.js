@@ -68,4 +68,6 @@ let y1 = y++
 
 console.log("2" === 2)
 
-// Note (===) is not only checks the value but also checks the data type same or not. It's strictly check .
+// Note: (===) is not only checks the value but also checks the data type same or not. It's strictly check .
+
+// Note: Very important for interview question
